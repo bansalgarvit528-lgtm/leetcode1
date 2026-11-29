@@ -175,6 +175,7 @@
 | [0002-add-two-numbers](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0021-merge-two-sorted-lists) |
 | [0061-rotate-list](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0061-rotate-list) |
+| [0141-linked-list-cycle](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0142-linked-list-cycle-ii) |
 | [0206-reverse-linked-list](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0206-reverse-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0876-middle-of-the-linked-list) |
@@ -187,6 +188,7 @@
 | [0061-rotate-list](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0125-valid-palindrome) |
+| [0141-linked-list-cycle](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0142-linked-list-cycle-ii) |
 | [0151-reverse-words-in-a-string](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0151-reverse-words-in-a-string) |
 | [0202-happy-number](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0202-happy-number) |
@@ -264,6 +266,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0141-linked-list-cycle](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0202-happy-number) |
@@ -414,5 +417,6 @@
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
+| [0141-linked-list-cycle](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0142-linked-list-cycle-ii) |
 <!---LeetCode Topics End-->
