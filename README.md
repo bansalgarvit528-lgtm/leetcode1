@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0004-median-of-two-sorted-arrays) |
+| [0011-container-with-most-water](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0035-search-insert-position) |
@@ -62,6 +63,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0011-container-with-most-water) |
 | [0561-array-partition](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0561-array-partition) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1323-maximum-69-number](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/1323-maximum-69-number) |
@@ -184,6 +186,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
