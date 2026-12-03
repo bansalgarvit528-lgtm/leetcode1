@@ -15,6 +15,7 @@
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0198-house-robber) |
 | [0204-count-primes](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0268-missing-number) |
@@ -141,6 +142,7 @@
 | [0007-reverse-integer](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0009-palindrome-number) |
 | [0070-climbing-stairs](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0070-climbing-stairs) |
+| [0189-rotate-array](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0268-missing-number) |
@@ -198,6 +200,7 @@
 | [0141-linked-list-cycle](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0142-linked-list-cycle-ii) |
 | [0151-reverse-words-in-a-string](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0151-reverse-words-in-a-string) |
+| [0189-rotate-array](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0202-happy-number) |
 | [0541-reverse-string-ii](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0541-reverse-string-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0876-middle-of-the-linked-list) |
