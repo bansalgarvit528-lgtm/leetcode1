@@ -233,6 +233,7 @@
 | [1684-count-the-number-of-consistent-strings](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1773-count-items-matching-a-rule](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/1773-count-items-matching-a-rule) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [1945-sum-of-digits-of-string-after-convert](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/1945-sum-of-digits-of-string-after-convert) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -248,6 +249,7 @@
 |  |
 | ------- |
 | [1920-build-array-from-permutation](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/1920-build-array-from-permutation) |
+| [1945-sum-of-digits-of-string-after-convert](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/1945-sum-of-digits-of-string-after-convert) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2553-separate-the-digits-in-an-array](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/2553-separate-the-digits-in-an-array) |
 | [3360-stone-removal-game](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/3360-stone-removal-game) |
