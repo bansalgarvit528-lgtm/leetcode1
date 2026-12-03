@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0011-container-with-most-water) |
+| [0014-longest-common-prefix](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0035-search-insert-position) |
@@ -213,6 +214,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0014-longest-common-prefix](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0014-longest-common-prefix) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0125-valid-palindrome) |
@@ -424,4 +426,8 @@
 | ------- |
 | [0141-linked-list-cycle](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0142-linked-list-cycle-ii) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
