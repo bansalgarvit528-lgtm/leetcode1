@@ -60,6 +60,7 @@
 | [3731-find-missing-elements](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/3731-find-missing-elements) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/3774-absolute-difference-between-maximum-and-minimum-k-elements) |
+| [3833-count-dominant-indices](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/3833-count-dominant-indices) |
 | [3842-toggle-light-bulbs](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Greedy
@@ -366,6 +367,7 @@
 | ------- |
 | [0204-count-primes](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0204-count-primes) |
 | [1291-sequential-digits](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/1291-sequential-digits) |
+| [3833-count-dominant-indices](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/3833-count-dominant-indices) |
 ## Memoization
 |  |
 | ------- |
