@@ -177,6 +177,7 @@
 | [3658-gcd-of-odd-and-even-sums](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3855-sum-of-k-digit-numbers-in-a-range](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/3855-sum-of-k-digit-numbers-in-a-range) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/3894-traffic-signal-color) |
 | [4000-largest-integer-with-given-digit-sum](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Linked List
 |  |
@@ -250,6 +251,7 @@
 | [3120-count-the-number-of-special-characters-i](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/3120-count-the-number-of-special-characters-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/3498-reverse-degree-of-a-string) |
 | [3612-process-string-with-special-operations-i](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/3612-process-string-with-special-operations-i) |
+| [3894-traffic-signal-color](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -264,6 +266,7 @@
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/3894-traffic-signal-color) |
 ## Database
 |  |
 | ------- |
