@@ -247,6 +247,7 @@
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/2255-count-prefixes-of-a-given-string) |
+| [2262-total-appeal-of-a-string](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/2262-total-appeal-of-a-string) |
 | [2418-sort-the-people](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/2418-sort-the-people) |
 | [3019-number-of-changing-keys](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/3019-number-of-changing-keys) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/3090-maximum-length-substring-with-two-occurrences) |
@@ -282,6 +283,7 @@
 | [0458-poor-pigs](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/0458-poor-pigs) |
 | [1137-n-th-tribonacci-number](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/1137-n-th-tribonacci-number) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2262-total-appeal-of-a-string](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/2262-total-appeal-of-a-string) |
 ## Hash Table
 |  |
 | ------- |
@@ -305,6 +307,7 @@
 | [1748-sum-of-unique-elements](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/1748-sum-of-unique-elements) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2262-total-appeal-of-a-string](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/2262-total-appeal-of-a-string) |
 | [2418-sort-the-people](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/2418-sort-the-people) |
 | [2784-check-if-array-is-good](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/2784-check-if-array-is-good) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/bansalgarvit528-lgtm/leetcode1/tree/master/3090-maximum-length-substring-with-two-occurrences) |
